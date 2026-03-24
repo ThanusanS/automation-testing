@@ -10,7 +10,3 @@
 ## Run Tests
 pytest
 
-## Test Site
-https://www.saucedemo.com
-Username: standard_user
-Password: secret_sauce
